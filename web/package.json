@@ -22,7 +22,7 @@
     "@nuxtjs/i18n": "^10.5.0",
     "@pinia/nuxt": "^1.0.3",
     "@vue-dnd-kit/core": "^3.1.0",
-    "better-sqlite3": "^13.0.3",
+    "better-sqlite3": "^13.2.0",
     "driver.js": "^1.14.0",
     "firebase": "^13.1.0",
     "import-in-the-middle": "^3.5.3",
