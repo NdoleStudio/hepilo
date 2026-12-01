@@ -28,7 +28,7 @@
     "import-in-the-middle": "^3.5.3",
     "nuxt": "~4.6.4",
     "pinia": "^4.1.0",
-    "sass": "^1.107.0",
+    "sass": "^1.108.2",
     "short-uuid": "^6.0.3",
     "simple-icons": "^16.36.0",
     "typewriter-effect": "^3.3.0",
