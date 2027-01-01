@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@mdi/js": "^7.4.47",
-    "@nuxt/content": "^3.16.2",
+    "@nuxt/content": "^3.17.1",
     "@nuxt/fonts": "^1.2.0",
     "@nuxtjs/i18n": "^10.7.0",
     "@pinia/nuxt": "^1.0.3",
