@@ -23,8 +23,7 @@ useSeoDefaults({
         <div class="break-word">
           <p>
             {{ $t('legal.termsIntro', { appName }) }}
-            <a :href="appUrl">{{ appUrl }}</a
-            >.
+            <a :href="appUrl">{{ appUrl }}</a>.
           </p>
           <p>{{ $t('legal.termsAcceptance', { appName }) }}</p>
           <p>{{ $t('legal.termsTerminology') }}</p>
@@ -34,8 +33,7 @@ useSeoDefaults({
             {{ $t('legal.cookiesText1', { appName }) }}
             <a href="https://firebase.google.com/support/privacy" target="_blank">{{
               $t('legal.cookiesFirebaseLink')
-            }}</a
-            >.
+            }}</a>.
           </p>
           <p>{{ $t('legal.cookiesText2') }}</p>
 
@@ -101,8 +99,7 @@ useSeoDefaults({
             {{ $t('legal.yourPrivacyText') }}
             <NuxtLink :to="localePath('/privacy-policy')">{{
               $t('legal.yourPrivacyLink')
-            }}</NuxtLink
-            >.
+            }}</NuxtLink>.
           </p>
 
           <h2 class="text-headline-medium mt-6 mb-2">{{ $t('legal.reservationTitle') }}</h2>

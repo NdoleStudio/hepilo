@@ -23,8 +23,7 @@ useSeoDefaults({
         <div class="break-word">
           <p>
             {{ $t('legal.privacyIntro', { appName }) }}
-            <a :href="appUrl">{{ appUrl }}</a
-            >{{ $t('legal.privacyIntroSuffix', { appName }) }}
+            <a :href="appUrl">{{ appUrl }}</a>{{ $t('legal.privacyIntroSuffix', { appName }) }}
           </p>
           <p>{{ $t('legal.privacyContact') }}</p>
           <p>{{ $t('legal.privacyScope', { appName }) }}</p>
@@ -34,8 +33,7 @@ useSeoDefaults({
             {{ $t('legal.consentText') }}
             <NuxtLink :to="localePath('/terms-and-conditions')">{{
               $t('legal.consentLink')
-            }}</NuxtLink
-            >.
+            }}</NuxtLink>.
           </p>
 
           <h2 class="text-headline-medium mt-6 mb-2">{{ $t('legal.infoCollectTitle') }}</h2>
