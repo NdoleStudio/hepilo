@@ -174,8 +174,7 @@ onBeforeUnmount(() => {
               {{ t('home.openSourceSubtitle') }}
               <a href="https://opensource.org/licenses/MIT" class="text-decoration-none">{{
                 t('home.mitLicense')
-              }}</a
-              >{{ t('home.openSourceSubtitleSuffix') }}
+              }}</a>{{ t('home.openSourceSubtitleSuffix') }}
             </h2>
             <div class="d-flex align-center" :class="{ 'justify-center': mdAndDown }">
               <a :href="githubLink" class="mt-2">

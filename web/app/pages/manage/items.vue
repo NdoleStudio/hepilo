@@ -321,8 +321,7 @@ function clearForm() {
               </div>
               <div class="text-break">
                 {{ $t('list.deleteConfirmation') }}
-                <v-code>{{ editedItem.name }}</v-code
-                >?
+                <v-code>{{ editedItem.name }}</v-code>?
               </div>
             </v-card-title>
             <v-card-actions>
